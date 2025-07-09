@@ -1,1 +1,1 @@
-We continued with the brackets. 
+We continued with the brackets. We filed the brackets using a drill to make space for the bolts. We made 2 spaces for the bolts to attach to the aluminum extrusions 
