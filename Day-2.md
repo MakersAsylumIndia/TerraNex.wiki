@@ -3,3 +3,4 @@ On Day 2, we made progress on our robot. We successfully completed the chassis a
 We also started assembling the actuator. However, we encountered a mechanical issue, something wasn’t aligning properly, which affected the actuator’s movement. We noted the problem and planned to troubleshoot in the next session. We planned to fix it by checking the internal fit or adjusting the printed components.
 In parallel, we briefly worked on a few side tasks. We designed our names in Fusion 360 to be 3D printed and attached to custom stamps. We also used LightBurn to create a laser-cut Maker’s Badge. We also finished the stamps we had made by learning about power tools and attaching the base to the handle.
 
+![WhatsApp Image 2025-07-08 at 16 26 08 (1)](https://github.com/user-attachments/assets/ec450c60-541b-439c-b522-80225e08a37f)
