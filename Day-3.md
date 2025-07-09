@@ -1,1 +1,1 @@
-We continued with the brackets
+We continued with the brackets. 
