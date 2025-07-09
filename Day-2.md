@@ -4,3 +4,5 @@ We also started assembling the actuator. However, we encountered a mechanical is
 In parallel, we briefly worked on a few side tasks. We designed our names in Fusion 360 to be 3D printed and attached to custom stamps. We also used LightBurn to create a laser-cut Maker’s Badge. We also finished the stamps we had made by learning about power tools and attaching the base to the handle.
 
 ![IMG_0607](https://github.com/user-attachments/assets/057d3276-2f95-47f5-bc8e-b9c91af94da9)
+ 
+![Aluminium extrusions](https://github.com/user-attachments/assets/646a9397-26c6-48a6-a2e2-0df7ec2c566a)
