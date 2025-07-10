@@ -7,5 +7,7 @@ After we laser cut the baseplate we realized the laser had messed up and the hol
 
 ![WhatsApp Image 2025-07-10 at 15 22 11 (6)](https://github.com/user-attachments/assets/dfcf9eca-cf7d-4e2e-96d1-c8509b227fcc)
 ![WhatsApp Image 2025-07-10 at 15 22 12 (3)](https://github.com/user-attachments/assets/25e9a618-ee96-4d64-aecd-f83dc8eabd91)
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/98921e8b-e4ed-4be7-8999-6fab92e923b8" />
+
 ![WhatsApp Image 2025-07-10 at 15 22 12 (4)](https://github.com/user-attachments/assets/7662b551-7cb1-4bae-9c7e-6dfd775f45fe)
 ![WhatsApp Image 2025-07-10 at 15 22 12 (5)](https://github.com/user-attachments/assets/e301d3bf-2eaf-48c8-a7cb-7140b7394f8e)
