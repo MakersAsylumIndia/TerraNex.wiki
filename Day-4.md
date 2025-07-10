@@ -3,6 +3,7 @@ Today was a challenging day as we faced multiple issues with our chassis. We beg
 As a result, we finalized a new wheel design and began reinforcing the section of the chassis where the actuator would be mounted. To improve alignment and stability, we inserted carefully cut pieces of hard foam and wood between key components. However, another setback occurred when we realized we had forgotten to insert a few T-nuts into the grooves of the aluminum extrusion. This required us to disassemble part of the chassis once again to correct the mistake.
 
 After a painstaking third reassembly, we moved forward by designing the acrylic baseplate in Fusion 360. This baseplate will sit atop the extrusions and includes precise mounting and wiring holes to accommodate all electronic and mechanical components.
+After we laser cut the baseplate we realized the laser had messed up and the holes were a little different than what they were supposed to be. We had to cut the sheet to make it fit with where we wanted to screw and then we attached it to the bot. We also tested the new wheel design and sent the other 3 to print overnight.
 
 ![WhatsApp Image 2025-07-10 at 15 22 11 (6)](https://github.com/user-attachments/assets/dfcf9eca-cf7d-4e2e-96d1-c8509b227fcc)
 ![WhatsApp Image 2025-07-10 at 15 22 12 (3)](https://github.com/user-attachments/assets/25e9a618-ee96-4d64-aecd-f83dc8eabd91)
