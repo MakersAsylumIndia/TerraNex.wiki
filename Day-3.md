@@ -7,3 +7,5 @@ Last but not least, we created the linear actuator. I decided to connect the mot
 ![Actuator](https://github.com/user-attachments/assets/dab220d9-6776-4eba-825a-3a184f4d71ae)
 ![Wheels](https://github.com/user-attachments/assets/7efaca4f-e5f5-4ad8-b659-3d64de231980)
 ![WhatsApp Image 2025-07-10 at 15 22 11 (2)](https://github.com/user-attachments/assets/4ab1da36-52d1-4670-ab23-3d9d7054ba1b)
+![WhatsApp Image 2025-07-10 at 15 22 11 (1)](https://github.com/user-attachments/assets/5e3158cd-12be-4f80-8fd7-4673be8bae3c)
+![WhatsApp Image 2025-07-10 at 15 22 09 (2)](https://github.com/user-attachments/assets/1934b02c-b47e-4ae5-9e09-36a3f7c3f532)
