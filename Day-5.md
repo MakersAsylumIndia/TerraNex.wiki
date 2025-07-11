@@ -5,3 +5,5 @@
 * The wheels were interrupted and we had to print the top part again
 * Soldered the tmc2209
 * Started working on presentation
+
+We started with the wiring 
